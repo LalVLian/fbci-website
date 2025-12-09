@@ -1,0 +1,10 @@
+/node_modules/
+/vendor;
+[A[Fr/
+[A[C/n[B[C[C[C[C[C[/
+/storage/logs/
+/.idea/
+.vscode/
+[A/.vscode/
+/.DS_Store
+npm-deebug.log*
